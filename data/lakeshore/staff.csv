@@ -1,0 +1,8 @@
+# FICTIONAL SAMPLE DATA. Second test department for the CK1 demonstrations. Not a real school.
+staff_id,name,title,area,reports_to,available_hours_per_week,committed_hours_per_week
+L01,Alicia Moreno,Director of Athletics,Leadership,,50,46
+L02,Grant Okoye,Deputy Director of Athletics,Leadership,L01,45,39
+L03,Renee Castillo,"Associate Director, Facilities and Operations",Operations,L02,45,38
+L04,Tomas Becker,"Assistant Director, Corporate Partnerships",Revenue,L01,40,47
+L05,Imani Shaw,Director of Compliance,Compliance,L02,40,34
+L06,Wesley Tran,Business Manager,Finance,L01,40,36

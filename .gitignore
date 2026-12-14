@@ -1,0 +1,14 @@
+# environment
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Office lock files and local backups
+~$*
+*.backup_*
+# internal: call prep scripts and the packaging step for the client folder
+case_study/demo*_walkthrough.md
+case_study/build_proof_package.py
+proof_package/
+# run artifacts that change every run
+outputs/**/approval_log.csv

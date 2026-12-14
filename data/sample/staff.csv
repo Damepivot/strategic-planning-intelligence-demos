@@ -1,0 +1,12 @@
+# FICTIONAL SAMPLE DATA. Invented for demonstrations of the CK1 Strategic Planning Intelligence Framework. Not a real school.
+staff_id,name,title,area,reports_to,available_hours_per_week,committed_hours_per_week
+S01,Morgan Hale,Director of Athletics,Leadership,,50,44
+S02,Priya Desai,Deputy Director of Athletics,Leadership,S01,45,40
+S03,Marcus Bell,"Senior Associate Director, External Relations",Revenue,S01,45,41
+S04,Dana Okafor,"Chief Financial Officer, Athletics",Finance,S01,45,38
+S05,Luis Romero,"Associate Director, Ticketing and Premium Seating",Revenue,S03,40,36
+S06,Hannah Cho,"Associate Director, Development",Fundraising,S03,40,52
+S07,Terrence Ward,"Senior Associate Director, Student-Athlete Development",Student-Athlete Experience,S02,40,35
+S08,Elena Brooks,"Associate Director, Compliance",Compliance,S02,40,33
+S09,Jordan Fields,"Director, Marketing and Fan Engagement",Revenue,S03,40,37
+S10,Sam Whitaker,"Director, Facilities and Operations",Operations,S02,40,34

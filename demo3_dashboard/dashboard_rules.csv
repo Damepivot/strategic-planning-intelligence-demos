@@ -1,0 +1,4 @@
+rule,value,meaning
+verify_tolerance_pct,1,"Shown for reference only. The rule itself lives in common/framework.py (TOLERANCE_PCT) so Demos 1 and 3 use the same one: within 1 percent of the source value matches; anything further is flagged Check"
+stale_source_days,45,"A source whose latest record is older than this many days before the report date is flagged stale"
+watch_line_over_pct,5,"Any single budget line this many percent off budget is listed under Outside the plan, even if no goal covers it"

@@ -1,0 +1,146 @@
+# FICTIONAL SAMPLE DATA. Invented for demonstrations of the CK1 Strategic Planning Intelligence Framework. Not a real school.
+month,line,type,budget,actual
+2026-07,Ticketing,Revenue,126000.0,125100.0
+2026-08,Ticketing,Revenue,336000.0,301200.0
+2026-09,Ticketing,Revenue,672000.0,668300.0
+2026-10,Ticketing,Revenue,630000.0,635300.0
+2026-11,Ticketing,Revenue,546000.0,580100.0
+2026-12,Ticketing,Revenue,420000.0,450700.0
+2027-01,Ticketing,Revenue,336000.0,358300.0
+2027-02,Ticketing,Revenue,294000.0,297200.0
+2027-03,Ticketing,Revenue,252000.0,258100.0
+2027-04,Ticketing,Revenue,210000.0,205500.0
+2027-05,Ticketing,Revenue,210000.0,234500.0
+2027-06,Ticketing,Revenue,168000.0,165300.0
+2026-07,Premium Seating,Revenue,39000.0,31000.0
+2026-08,Premium Seating,Revenue,104000.0,85900.0
+2026-09,Premium Seating,Revenue,208000.0,176600.0
+2026-10,Premium Seating,Revenue,195000.0,143000.0
+2026-11,Premium Seating,Revenue,169000.0,130600.0
+2026-12,Premium Seating,Revenue,130000.0,96900.0
+2027-01,Premium Seating,Revenue,104000.0,82000.0
+2027-02,Premium Seating,Revenue,91000.0,68300.0
+2027-03,Premium Seating,Revenue,78000.0,60600.0
+2027-04,Premium Seating,Revenue,65000.0,49800.0
+2027-05,Premium Seating,Revenue,65000.0,49900.0
+2027-06,Premium Seating,Revenue,52000.0,41300.0
+2026-07,Donations,Revenue,566700.0,551200.0
+2026-08,Donations,Revenue,566700.0,571000.0
+2026-09,Donations,Revenue,566700.0,572300.0
+2026-10,Donations,Revenue,566700.0,523000.0
+2026-11,Donations,Revenue,566700.0,599300.0
+2026-12,Donations,Revenue,566700.0,596400.0
+2027-01,Donations,Revenue,566700.0,584000.0
+2027-02,Donations,Revenue,566700.0,546400.0
+2027-03,Donations,Revenue,566700.0,573100.0
+2027-04,Donations,Revenue,566700.0,555400.0
+2027-05,Donations,Revenue,566700.0,590000.0
+2027-06,Donations,Revenue,566700.0,550500.0
+2026-07,Sponsorship,Revenue,87000.0,80800.0
+2026-08,Sponsorship,Revenue,232000.0,219900.0
+2026-09,Sponsorship,Revenue,464000.0,445200.0
+2026-10,Sponsorship,Revenue,435000.0,447200.0
+2026-11,Sponsorship,Revenue,377000.0,356700.0
+2026-12,Sponsorship,Revenue,290000.0,288000.0
+2027-01,Sponsorship,Revenue,232000.0,243500.0
+2027-02,Sponsorship,Revenue,203000.0,199400.0
+2027-03,Sponsorship,Revenue,174000.0,175800.0
+2027-04,Sponsorship,Revenue,145000.0,166800.0
+2027-05,Sponsorship,Revenue,145000.0,150200.0
+2027-06,Sponsorship,Revenue,116000.0,123500.0
+2026-07,Media Rights,Revenue,283300.0,285500.0
+2026-08,Media Rights,Revenue,283300.0,279300.0
+2026-09,Media Rights,Revenue,283300.0,259200.0
+2026-10,Media Rights,Revenue,283300.0,296200.0
+2026-11,Media Rights,Revenue,283300.0,282100.0
+2026-12,Media Rights,Revenue,283300.0,305000.0
+2027-01,Media Rights,Revenue,283300.0,299600.0
+2027-02,Media Rights,Revenue,283300.0,278500.0
+2027-03,Media Rights,Revenue,283300.0,268400.0
+2027-04,Media Rights,Revenue,283300.0,268600.0
+2027-05,Media Rights,Revenue,283300.0,276000.0
+2027-06,Media Rights,Revenue,283300.0,280100.0
+2026-07,Conference Distribution,Revenue,425000.0,432500.0
+2026-08,Conference Distribution,Revenue,425000.0,404000.0
+2026-09,Conference Distribution,Revenue,425000.0,393800.0
+2026-10,Conference Distribution,Revenue,425000.0,449500.0
+2026-11,Conference Distribution,Revenue,425000.0,410000.0
+2026-12,Conference Distribution,Revenue,425000.0,439800.0
+2027-01,Conference Distribution,Revenue,425000.0,445300.0
+2027-02,Conference Distribution,Revenue,425000.0,443000.0
+2027-03,Conference Distribution,Revenue,425000.0,462300.0
+2027-04,Conference Distribution,Revenue,425000.0,426700.0
+2027-05,Conference Distribution,Revenue,425000.0,428700.0
+2027-06,Conference Distribution,Revenue,425000.0,422000.0
+2026-07,Institutional Support,Revenue,1625000.0,1773200.0
+2026-08,Institutional Support,Revenue,1625000.0,1642400.0
+2026-09,Institutional Support,Revenue,1625000.0,1735100.0
+2026-10,Institutional Support,Revenue,1625000.0,1581700.0
+2026-11,Institutional Support,Revenue,1625000.0,1710300.0
+2026-12,Institutional Support,Revenue,1625000.0,1649500.0
+2027-01,Institutional Support,Revenue,1625000.0,1805300.0
+2027-02,Institutional Support,Revenue,1625000.0,1648000.0
+2027-03,Institutional Support,Revenue,1625000.0,1715100.0
+2027-04,Institutional Support,Revenue,1625000.0,1637700.0
+2027-05,Institutional Support,Revenue,1625000.0,1532900.0
+2027-06,Institutional Support,Revenue,1625000.0,1469200.0
+2026-07,Salaries and Benefits,Expense,1558300.0,1542800.0
+2026-08,Salaries and Benefits,Expense,1558300.0,1575200.0
+2026-09,Salaries and Benefits,Expense,1558300.0,1621800.0
+2026-10,Salaries and Benefits,Expense,1558300.0,1520700.0
+2026-11,Salaries and Benefits,Expense,1558300.0,1544400.0
+2026-12,Salaries and Benefits,Expense,1558300.0,1569800.0
+2027-01,Salaries and Benefits,Expense,1558300.0,1684800.0
+2027-02,Salaries and Benefits,Expense,1558300.0,1553700.0
+2027-03,Salaries and Benefits,Expense,1558300.0,1583100.0
+2027-04,Salaries and Benefits,Expense,1558300.0,1677900.0
+2027-05,Salaries and Benefits,Expense,1558300.0,1566300.0
+2027-06,Salaries and Benefits,Expense,1558300.0,1623500.0
+2026-07,Scholarships,Expense,933300.0,930500.0
+2026-08,Scholarships,Expense,933300.0,984900.0
+2026-09,Scholarships,Expense,933300.0,971800.0
+2026-10,Scholarships,Expense,933300.0,980400.0
+2026-11,Scholarships,Expense,933300.0,970600.0
+2026-12,Scholarships,Expense,933300.0,932200.0
+2027-01,Scholarships,Expense,933300.0,943200.0
+2027-02,Scholarships,Expense,933300.0,974100.0
+2027-03,Scholarships,Expense,933300.0,961600.0
+2027-04,Scholarships,Expense,933300.0,885200.0
+2027-05,Scholarships,Expense,933300.0,902800.0
+2027-06,Scholarships,Expense,933300.0,943300.0
+2026-07,Team Travel,Expense,258300.0,265400.0
+2026-08,Team Travel,Expense,258300.0,254100.0
+2026-09,Team Travel,Expense,258300.0,258100.0
+2026-10,Team Travel,Expense,258300.0,238100.0
+2026-11,Team Travel,Expense,258300.0,268500.0
+2026-12,Team Travel,Expense,258300.0,259800.0
+2027-01,Team Travel,Expense,258300.0,257200.0
+2027-02,Team Travel,Expense,258300.0,267600.0
+2027-03,Team Travel,Expense,258300.0,264400.0
+2027-04,Team Travel,Expense,258300.0,238400.0
+2027-05,Team Travel,Expense,258300.0,266600.0
+2027-06,Team Travel,Expense,258300.0,257700.0
+2026-07,Operations,Expense,366700.0,348800.0
+2026-08,Operations,Expense,366700.0,368200.0
+2026-09,Operations,Expense,366700.0,372700.0
+2026-10,Operations,Expense,366700.0,374700.0
+2026-11,Operations,Expense,366700.0,382400.0
+2026-12,Operations,Expense,366700.0,375000.0
+2027-01,Operations,Expense,366700.0,373400.0
+2027-02,Operations,Expense,366700.0,376500.0
+2027-03,Operations,Expense,366700.0,378000.0
+2027-04,Operations,Expense,366700.0,386400.0
+2027-05,Operations,Expense,366700.0,372600.0
+2027-06,Operations,Expense,366700.0,379000.0
+2026-07,Revenue Share Allocation,Expense,408300.0,414900.0
+2026-08,Revenue Share Allocation,Expense,408300.0,429900.0
+2026-09,Revenue Share Allocation,Expense,408300.0,420800.0
+2026-10,Revenue Share Allocation,Expense,408300.0,422700.0
+2026-11,Revenue Share Allocation,Expense,408300.0,421900.0
+2026-12,Revenue Share Allocation,Expense,408300.0,404400.0
+2027-01,Revenue Share Allocation,Expense,408300.0,401100.0
+2027-02,Revenue Share Allocation,Expense,408300.0,423300.0
+2027-03,Revenue Share Allocation,Expense,408300.0,383600.0
+2027-04,Revenue Share Allocation,Expense,408300.0,411200.0
+2027-05,Revenue Share Allocation,Expense,408300.0,429500.0
+2027-06,Revenue Share Allocation,Expense,408300.0,393000.0

@@ -1,0 +1,4 @@
+rule,value,what it means
+behind_tolerance,0.05,"A goal is behind when it trails its expected pace by more than this share of the whole climb from starting point to target (0.05 = 5 percent)"
+stale_weeks,2,"A goal turns Red when its owner has not entered an update for this many weeks"
+plan_start,2027-07-01,"First day of the plan year; every goal's expected pace starts here"

@@ -1,0 +1,6 @@
+FICTIONAL SAMPLE DATA
+
+1. Ticketing annual total in finance_annual_summary.csv is $185,000 higher than its monthly rows.
+2. Premium Seating actuals run about 20% under budget all year (an indicator out of range).
+3. Hannah Cho (Development) is committed 52 hours a week against 40 available (over capacity).
+4. Last year's donor goal (3,600 active donors) was missed (about 3,100 to 3,400 a month).

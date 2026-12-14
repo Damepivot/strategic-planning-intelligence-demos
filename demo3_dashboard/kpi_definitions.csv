@@ -1,0 +1,11 @@
+kpi_id,kpi,source,calculation,unit,better,green_at,yellow_at,linked_goal,owner,why_it_matters
+K01,Strategic goals on track,goals tracker,share_green,percent,higher,70,55,,Director of Athletics,Share of plan goals that are Green this week
+K02,Plan checkpoints missed,goals tracker,missed_checkpoints,count,lower,0,1,,Director of Athletics,A missed quarterly checkpoint means the year-end target is at risk
+K03,Revenue to date against budget,finance,revenue_vs_budget,percent,higher,98,95,,"Chief Financial Officer, Athletics",All revenue lines booked so far this fiscal year against budget for the same months
+K04,Expenses to date against budget,finance,expense_vs_budget,percent,lower,101,103,,"Chief Financial Officer, Athletics",All expense lines spent so far against budget for the same months
+K05,Premium seating revenue against budget,finance,line_vs_budget:Premium Seating,percent,higher,95,90,1.1,"Associate Director, Ticketing and Premium Seating",Booked premium revenue so far against budget for the same months
+K06,Football capacity sold,ticketing,capacity_pct:Football,percent,higher,100,96,1.2,"Director, Marketing and Fan Engagement",Average share of seats sold at home games this season against the goal's expected pace
+K07,Active donors,fundraising,active_donors_vs_pace,count,higher,100,98,2.1,"Associate Director, Development",Active donors in the fundraising system at month end against the goal's expected pace
+K08,Gift dollars to date against budget,fundraising,gift_dollars_vs_budget,percent,higher,98,95,,"Senior Associate Director, External Relations",Gifts received so far against the Donations budget for the same months
+K09,Graduation success rate,student-athlete records,graduation_success_rate,percent,higher,100,98,4.1,"Senior Associate Director, Student-Athlete Development","Department rate (participant weighted) against the goal, latest certified year"
+K10,Staff over capacity,staff list,staff_over_capacity,count,lower,0,1,,Deputy Director of Athletics,Staff committed to more hours than they have available
